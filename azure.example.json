@@ -1,0 +1,12 @@
+﻿{
+  "Azure": {
+    "BlobSasUrl": "https://<account>.blob.core.windows.net/<container>/<file.md>?<read-only-sas>",
+    "OpenAIEndpoint": "https://<resource>.openai.azure.com",
+    "OpenAIKey": "<azure-openai-key>",
+    "EmbeddingDeployment": "<embedding-deployment>",
+    "ChatDeployment": "<chat-deployment>",
+    "SearchEndpoint": "https://<service>.search.windows.net",
+    "SearchAdminKey": "<search-admin-key>",
+    "IndexName": "orbit-documents"
+  }
+}

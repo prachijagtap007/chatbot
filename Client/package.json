@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "esbuild src.jsx --bundle --minify --outfile=../wwwroot/app.js"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.16.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-redux": "^9.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
